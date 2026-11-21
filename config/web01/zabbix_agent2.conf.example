@@ -1,0 +1,6 @@
+# Zabbix Agent 2 configuration for web01
+# Zabbix Server: monitor01
+
+Server=192.168.56.17
+ServerActive=192.168.56.17
+Hostname=web01
