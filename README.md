@@ -66,7 +66,6 @@ Zabbix frontend:
 - VMware / VirtualBox
 - Linux
 =======
-
 ## Repository Structure
 
 - `config/web01/zabbix_agent2.conf.example` - Zabbix Agent 2 configuration example.
