@@ -1,4 +1,4 @@
-# Proactive Infrastructure Monitoring with Zabbix
+﻿# Proactive Infrastructure Monitoring with Zabbix
 
 ## Project Overview
 This project demonstrates proactive infrastructure monitoring using **Zabbix 7.0.32** on Ubuntu Server 22.04.5 LTS.
@@ -57,19 +57,7 @@ Zabbix frontend:
 
 ## Technologies Used
 
-<<<<<<< HEAD
-- Zabbix 7.0.32
-- Ubuntu Server 22.04.5 LTS
-- Zabbix Agent 2
-- MariaDB
-- Apache
-- VMware / VirtualBox
-- Linux
-=======
-
-\## Technologies Used
-
-
+## Technologies Used
 
 - Zabbix 7.0.32
 - Ubuntu Server 22.04.5 LTS
@@ -84,3 +72,4 @@ Zabbix frontend:
 - `config/web01/zabbix_agent2.conf.example` - Zabbix Agent 2 configuration example.
 - `docs/implementation.md` - Implementation and validation documentation.
 - `Screenshots/` - Monitoring evidence screenshots.
+
