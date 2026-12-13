@@ -67,18 +67,6 @@ Zabbix frontend:
 - Linux
 =======
 
-\## Technologies Used
-
-
-
-- Zabbix 7.0.32
-- Ubuntu Server 22.04.5 LTS
-- Zabbix Agent 2
-- MariaDB
-- Apache
-- VMware / VirtualBox
-- Linux
-
 ## Repository Structure
 
 - `config/web01/zabbix_agent2.conf.example` - Zabbix Agent 2 configuration example.
