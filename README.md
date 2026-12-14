@@ -73,3 +73,9 @@ Zabbix frontend:
 - `docs/implementation.md` - Implementation and validation documentation.
 - `Screenshots/` - Monitoring evidence screenshots.
 
+config/
+├── monitor01/
+│   ├── zabbix_server.conf          # Actual sanitized Zabbix server configuration
+│   └── zabbix_server.conf.example  # Configuration template
+└── web01/
+    └── zabbix_agent2.conf.example
